@@ -16,7 +16,8 @@ build:
   number: {{ build }}
   string: mpi_{{ mpi_label }}_h{{ PKG_HASH }}_{{ build }}
   run_exports:
-    - libboost-mpi
+    - {{ pin_subpackage("libboost-mpi", max_pin="x.x") }}
+    - libboost-mpi * mpi_{{ mpi_label }}_*
 
 requirements:
   build:
