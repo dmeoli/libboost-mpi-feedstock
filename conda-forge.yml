@@ -1,6 +1,9 @@
 bot:
   abi_migration_branches:
   - abi
+  - v1.90
+  - v1.91
+  - v1.92
 build_platform:
   linux_ppc64le: linux_64
 conda_build_tool: rattler-build
